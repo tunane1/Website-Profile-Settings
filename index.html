@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Settings</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="visual-bg">
+      <div class="blur-spot spot-1"></div>
+      <div class="blur-spot spot-2"></div>
+    </div>
+
+    <div class="app-stage">
+      <header>
+        <div class="header-content">
+          <div class="logo-3d">🔮</div>
+          <h1>Profile Settings</h1>
+        </div>
+      </header>
+
+      <main>
+        <form class="settings-grid">
+          <section class="sticker account">
+            <div class="sticker-header">
+                <img src="https://img.icons8.com/fluency/96/user-male-circle.png" alt="user" class="section-icon"/>
+                <h2>Account</h2>
+            </div>
+            
+            <div class="input-wrap">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" type="text" placeholder="Gen Z User" />
+            </div>
+
+            <div class="input-wrap">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="creative@design.io" />
+            </div>
+
+            <div class="input-wrap">
+                <label for="language">Language</label>
+                <select id="language">
+                    <option>English</option>
+                    <option>Vietnamese</option>
+                    <option>Japanese</option>
+                </select>
+            </div>
+          </section>
+
+          <section class="sticker preferences">
+            <div class="sticker-header">
+                <img src="https://img.icons8.com/fluency/96/sparkles.png" alt="preferences" class="section-icon"/>
+                <h2>Preferences</h2>
+            </div>
+            
+            <div class="checkbox-group">
+                <label class="custom-check">
+                    <input type="checkbox" checked />
+                    <span class="checkmark"></span>
+                    <span class="text">Email notifications</span>
+                </label>
+                <label class="custom-check">
+                    <input type="checkbox" />
+                    <span class="checkmark"></span>
+                    <span class="text">Marketing updates</span>
+                </label>
+            </div>
+
+            <div class="input-wrap">
+                <label for="theme">Theme Mode</label>
+                <select id="theme">
+                    <option>Light</option>
+                    <option>Dark</option>
+                    <option>System</option>
+                </select>
+            </div>
+          </section>
+
+          <section class="sticker security">
+            <div class="sticker-header">
+                <img src="https://img.icons8.com/fluency/96/shield.png" alt="security" class="section-icon"/>
+                <h2>Security</h2>
+            </div>
+            
+            <div class="btn-group-row">
+                <button type="button" class="btn-sec">Change Password</button>
+                <button type="button" class="btn-sec">Enable 2FA</button>
+            </div>
+          </section>
+
+          <div class="final-actions">
+            <button type="button" class="btn-cancel">Cancel</button>
+            <button type="submit" class="btn-save">Save Changes</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>
